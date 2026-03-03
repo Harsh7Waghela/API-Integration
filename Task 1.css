@@ -1,0 +1,226 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #e2e8f0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  background-image: url('image.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+h1{
+  font-size:1.6rem;
+  font-weight:700;
+  color:#1b0fba;
+  margin-bottom:1.5rem;
+  letter-spacing:1px;
+}
+
+/* Search */
+.search{
+  display:flex;
+  gap:.5rem;
+  width:100%;
+  max-width:480px;
+  margin-bottom:1rem;
+}
+
+input{
+  flex:1;
+  background:#1e293b;
+  border:1px solid #334155;
+  border-radius:8px;
+  padding:.7rem 1rem;
+  color:#e2e8f0;
+  font-size:.95rem;
+  outline:none;
+}
+
+input:focus{border-color:#38bdf8}
+
+button{
+  background:#38bdf8;
+  color:#0f172a;
+  border:none;
+  border-radius:8px;
+  padding:.7rem 1.2rem;
+  font-weight:600;
+  cursor:pointer;
+  font-size:.95rem;
+}
+
+button:hover{background:#0ea5e9}
+
+/* Chips */
+.chips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem;
+  margin-bottom:1.5rem;
+}
+
+.chip{
+  background:#1e293b;
+  border:1px solid #334155;
+  border-radius:999px;
+  padding:.3rem .85rem;
+  font-size:.75rem;
+  color:#94a3b8;
+  cursor:pointer;
+}
+
+.chip:hover{border-color:#38bdf8;color:#38bdf8}
+
+/* Status */
+#status{
+  color:#64748b;
+  font-size:.9rem;
+  margin-bottom:1rem;
+}
+
+/* Result wrapper */
+#result {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Card */
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto 1rem auto;
+}
+
+/* Main weather */
+.main-temp{
+  font-size:5rem;
+  font-weight:700;
+  color:#38bdf8;
+  line-height:1;
+}
+
+.city{
+  font-size:1.2rem;
+  font-weight:600;
+  margin-bottom:.25rem;
+}
+
+.desc{
+  color:#94a3b8;
+  font-size:.9rem;
+  margin-bottom:1rem;
+}
+
+/* Stats grid */
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:.75rem;
+}
+
+.stat{
+  background:#0f172a;
+  border-radius:10px;
+  padding:.75rem 1rem;
+}
+
+.stat-label{
+  font-size:.65rem;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  color:#64748b;
+  margin-bottom:.3rem;
+}
+
+.stat-val{
+  font-size:1rem;
+  font-weight:600;
+}
+
+/* Section title */
+.section-title{
+  font-size:.7rem;
+  text-transform:uppercase;
+  letter-spacing:1.5px;
+  color:#38bdf8;
+  font-weight:600;
+  margin-bottom:.75rem;
+}
+
+/* Hourly */
+.hourly{
+  display:flex;
+  gap:.5rem;
+  overflow-x:auto;
+  padding-bottom:.5rem;
+  scrollbar-width:none;
+}
+
+.hourly::-webkit-scrollbar{display:none}
+
+.hcard{
+  background:#0f172a;
+  border:1px solid #334155;
+  border-radius:10px;
+  padding:.6rem .75rem;
+  text-align:center;
+  min-width:60px;
+  flex-shrink:0;
+}
+
+.hcard.now{border-color:#38bdf8}
+
+.htime{font-size:.65rem;color:#64748b;margin-bottom:.3rem}
+.hicon{font-size:1.1rem;margin-bottom:.3rem}
+.htemp{font-size:.85rem;font-weight:600}
+
+/* Daily */
+.drow{
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+  padding:.6rem 0;
+  border-bottom:1px solid #0f172a;
+}
+
+.drow:last-child{border:none}
+
+.dname{width:80px;font-size:.85rem;font-weight:500}
+.dicon{font-size:1.1rem}
+
+.dbar-wrap{
+  flex:1;
+  height:4px;
+  background:#0f172a;
+  border-radius:2px;
+}
+
+.dbar{
+  height:100%;
+  background:linear-gradient(90deg,#38bdf8,#6366f1);
+  border-radius:2px;
+}
+
+.dtemps{font-size:.78rem;color:#94a3b8;white-space:nowrap}
+.dtemps b{color:#e2e8f0}

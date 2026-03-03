@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="Task 1.css"/>
+</head>
+<body>
+
+<h1>⛅ Weather</h1>
+
+<div class="search">
+  <input id="inp" type="text" placeholder="Search city..." onkeydown="if(event.key==='Enter')go()"/>
+  <button onclick="go()">Go</button>
+</div>
+
+<div class="chips">
+  <span class="chip" onclick="load('Bengaluru')">Bengaluru</span>
+  <span class="chip" onclick="load('Mumbai')">Mumbai</span>
+  <span class="chip" onclick="load('Delhi')">Delhi</span>
+  <span class="chip" onclick="load('London')">London</span>
+  <span class="chip" onclick="load('Tokyo')">Tokyo</span>
+</div>
+
+<div id="status">Enter a city to get started</div>
+
+<div id="result">
+  <div class="card">
+    <div class="city" id="city"></div>
+    <div class="main-temp" id="temp"></div>
+    <div class="desc" id="desc"></div>
+    <div class="grid" id="stats"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">Hourly</div>
+    <div class="hourly" id="hourly"></div>
+  </div>
+
+  <div class="card">
+    <div class="section-title">7-Day</div>
+    <div id="daily"></div>
+  </div>
+</div>
+
+<script src="Task 1.js"></script>
+</body>
+</html>
